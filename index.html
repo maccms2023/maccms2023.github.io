@@ -1,25 +1,375 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <title>即将上线</title>
-  <style>
-    :root { color-scheme: dark; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
-    * { box-sizing: border-box; }
-    body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 2rem; color: #eef2ff; background: radial-gradient(ellipse at 50% 0%, #243b67 0, #101827 62%); }
-    main { max-width: 42rem; text-align: center; }
-    .mark { width: 4rem; height: 4rem; margin: 0 auto 2rem; display: grid; place-items: center; border: 1px solid #6076a8; border-radius: 1.25rem; color: #b7c8ff; font-size: 1.5rem; font-weight: 700; }
-    h1 { margin: 0; font-size: clamp(2.5rem, 8vw, 4.5rem); letter-spacing: -.05em; }
-    p { margin: 1rem 0 0; color: #b8c2d6; font-size: 1.125rem; line-height: 1.8; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0">
+
+<title>永久域名发布地址</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+}
+
+body{
+    background:
+    radial-gradient(circle at top,#222,#050505 70%);
+    color:#fff;
+    font-family:
+    "Microsoft YaHei",
+    Arial,
+    sans-serif;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+}
+
+
+.card{
+
+    width:100%;
+    max-width:380px;
+
+    text-align:center;
+
+    background:rgba(20,20,20,.95);
+
+    border-radius:20px;
+
+    padding:35px 25px;
+
+    border:1px solid #333;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.6);
+
+}
+
+
+.logo{
+
+    font-size:28px;
+    font-weight:bold;
+
+    margin-bottom:12px;
+
+}
+
+
+.desc{
+
+    color:#999;
+
+    font-size:14px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+.loader{
+
+    width:100%;
+
+    height:8px;
+
+    background:#333;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+
+
+.bar{
+
+    width:0%;
+
+    height:100%;
+
+    background:linear-gradient(90deg,#e53935,#ff9800);
+
+    border-radius:20px;
+
+    transition:.3s;
+
+}
+
+
+
+.percent{
+
+    margin-top:18px;
+
+    font-size:16px;
+
+}
+
+
+
+.status{
+
+    margin-top:12px;
+
+    color:#888;
+
+    font-size:13px;
+
+}
+
+
+
+.dot{
+
+    display:inline-block;
+
+    animation:flash 1.2s infinite;
+
+}
+
+
+
+@keyframes flash{
+
+    50%{
+        opacity:.3;
+    }
+
+}
+
+
+
+@media(max-width:480px){
+
+.card{
+
+    padding:30px 18px;
+
+}
+
+.logo{
+
+    font-size:24px;
+
+}
+
+}
+
+</style>
+
 </head>
+
+
 <body>
-  <main>
-    <div class="mark" aria-hidden="true">AV</div>
-    <h1>网站即将上线</h1>
-    <p>我们正在准备内容，请稍后再来。</p>
-  </main>
+
+
+<div class="card">
+
+
+<div class="logo">
+正在连接
+</div>
+
+
+<div class="desc">
+正在寻找最快服务器
+</div>
+
+
+
+<div class="loader">
+
+<div class="bar" id="bar"></div>
+
+</div>
+
+
+<div class="percent" id="percent">
+0%
+</div>
+
+
+<div class="status">
+线路检测中<span class="dot">...</span>
+</div>
+
+
+</div>
+
+
+
+<script>
+
+
+let pages=[
+  "https://ixxx11.pages.dev",
+    "https://ixxx22.pages.dev",
+    "https://ixxx33.pages.dev",
+    "https://ixxx44.pages.dev",
+    "https://ixxx55.pages.dev",
+    "https://ixxx66.pages.dev",
+    "https://ixxx77.pages.dev",
+    "https://ixxx88.pages.dev",
+"http://tv1.xn--wny87a449a.com/upload/kozyax_app/404.html",
+"https://appsjie.com/WxqqJump/404.html",
+"https://ihzbox.com/nmeng/404.html",
+"https://cjku.drvsw.com/404.html",
+"https://boxjhe.com/wuzei/404.html",
+"https://zbkm.lat/web/404.html",
+"https://wzhsj.com/baoyu/404.html",
+"https://ixmpay.com/kfu/user/404.html",
+"https://www.zmts2020.com//public/static/kindeditor/attached/file/20261031/20261031210605_28404.html",
+"http://www.lsh-hotel.com//kindeditor/attached/file/20261031/20261031210749_57473.html",
+"http://www.team4china.com//js/kindeditor/attached/file/20261031/20261031210801_31220.html",
+"http://www.stammkon.com//admin/kindeditor/attached/file/20261031/20261031210852_56321.html",
+"https://www.tw968.com//editor/kindeditor/attached/file/20261031/20261031131005_18100.html",
+"https://www.blissfulbrides.sg///public/kindeditor/attached/file/20261031/20261031211159_72346.html",
+    "https://ixxx911.pages.dev",
+    "https://ixxx922.pages.dev",
+    "https://ixxx933.pages.dev",
+    "https://ixxx944.pages.dev",
+    "https://ixxx955.pages.dev",
+    "https://ixxx966.pages.dev",
+    "https://ixxx977.pages.dev",
+    "https://ixxx988.pages.dev",
+    "https://ixxx900.pages.dev",
+    "https://ixxx921.pages.dev",
+    "https://ixxx931.pages.dev",
+    "https://ixxx941.pages.dev",
+    "https://ixxx951.pages.dev",
+    "https://ixxx961.pages.dev",
+    "https://ixxx971.pages.dev",
+    "https://ixxx981.pages.dev",
+    "https://ixxx901.pages.dev",
+    "https://ixxx99.pages.dev",
+"https://ixxx99.pages.dev"
+
+];
+
+
+
+let result=[];
+
+let finished=false;
+
+
+
+let progress=0;
+
+
+let timer=setInterval(()=>{
+
+
+if(progress<90){
+
+progress+=Math.floor(Math.random()*8)+2;
+
+if(progress>90)
+progress=90;
+
+
+update();
+
+}
+
+
+},150);
+
+
+
+function update(){
+
+document.getElementById("bar").style.width=progress+"%";
+
+document.getElementById("percent").innerHTML=progress+"%";
+
+}
+
+
+
+pages.forEach(url=>{
+
+
+let start=Date.now();
+
+
+fetch(url+"/ping.txt?"+Math.random(),{
+
+mode:"no-cors"
+
+})
+
+.then(()=>{
+
+
+result.push({
+
+url:url,
+
+time:Date.now()-start
+
+});
+
+
+jump();
+
+
+})
+
+.catch(()=>{});
+
+
+});
+
+
+
+// 生成 13 位随机数字，并拼接指定域名后缀
+function makeJumpUrl(url){
+  const randomNumber = String(Math.floor(1000000000000 + Math.random() * 9000000000000));
+  const suffix = randomNumber + ".com.Harvard.edu.mit.edu.nyu.edu.neu.edu";
+  return url + (url.indexOf("?") === -1 ? "?" : "&") + suffix;
+}
+
+function jump(){
+  if(finished || result.length === 0) return;
+
+  result.sort((a,b)=>a.time-b.time);
+  finished = true;
+  clearInterval(timer);
+  progress = 100;
+  update();
+
+  setTimeout(()=>{
+    location.href = makeJumpUrl(result[0].url);
+  },300);
+}
+
+setTimeout(()=>{
+  if(!finished){
+    finished = true;
+    clearInterval(timer);
+    location.href = makeJumpUrl(pages[0]);
+  }
+},3000);
+
+
+
+</script>
+
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"08f3f4dac4314559bb2cb9264438f04d","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
